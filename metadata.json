@@ -1,0 +1,6 @@
+{
+  "name": "FinSight Financial Platform",
+  "description": "Advanced financial analytics, portfolio management, AI market intelligence & trading simulator platform, built with React, Tailwind CSS, Chart.js, Express, and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

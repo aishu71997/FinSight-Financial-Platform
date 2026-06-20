@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* High Density Theme Colors & Layout Rules */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+}
+
+.dark, [data-theme="dark"] {
+  background-color: #0B0E11 !important;
+  color: #cbd5e1 !important;
+}
+
+/* Map existing custom backgrounds to the High Density palette */
+.dark .dark\:bg-\[\#07080b\] {
+  background-color: #0B0E11 !important;
+}
+
+.dark .dark\:bg-\[\#12141c\] {
+  background-color: #131722 !important;
+}
+
+.dark .dark\:bg-\[\#0c0d12\] {
+  background-color: #131722 !important;
+}
+
+.dark .dark\:bg-\[\#161821\]\/40 {
+  background-color: rgba(30, 34, 45, 0.45) !important;
+}
+
+.dark .dark\:bg-\[\#181b26\] {
+  background-color: #1e222d !important;
+}
+
+.dark .bg-\[\#0b0c10\] {
+  background-color: #131722 !important;
+}
+
+.dark .bg-\[\#0f111a\] {
+  background-color: #131722 !important;
+}
+
+.dark .bg-\[\#12141c\] {
+  background-color: #1e222d !important;
+}
+
+/* Ensure borders match TradingView-style dark gridlines */
+.dark .border-slate-800 {
+  border-color: #1f222e !important;
+}
+
+.dark .border-slate-850 {
+  border-color: #1f222e !important;
+}
+
+.dark .border-slate-200 {
+  border-color: #1f222e !important;
+}
+
+.dark .border-slate-100 {
+  border-color: #1f222e !important;
+}
+
+.dark .divide-slate-850\/30 > * {
+  border-color: #1f222e !important;
+}
+
+/* Swap Indigo accent brand colors with high premium Blue */
+.dark .text-indigo-600 {
+  color: #3b82f6 !important;
+}
+
+.dark .text-indigo-500 {
+  color: #3b82f6 !important;
+}
+
+.dark .text-indigo-400 {
+  color: #60a5fa !important;
+}
+
+.dark .text-indigo-300 {
+  color: #93c5fd !important;
+}
+
+.dark .bg-indigo-600 {
+  background-color: #2563eb !important;
+}
+
+.dark .bg-indigo-500 {
+  background-color: #3b82f6 !important;
+}
+
+.dark .bg-indigo-950 {
+  background-color: #1e222d !important;
+}
+
+.dark .bg-indigo-500\/10 {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+}
+
+.dark .border-indigo-500\/20 {
+  border-color: rgba(59, 130, 246, 0.2) !important;
+}
+
+.dark .focus\:ring-indigo-500:focus {
+  --tw-ring-color: #3b82f6 !important;
+}
+
+.dark .hover\:text-indigo-400:hover {
+  color: #60a5fa !important;
+}
+
+.dark .hover\:text-indigo-500:hover {
+  color: #3b82f6 !important;
+}
+
+/* Smooth high-density typography rendering */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom minimal scrollbar design for our quantitative blocks */
+.dynamic-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.dynamic-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dynamic-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.25);
+  border-radius: 99px;
+}
+
+.dynamic-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.45);
+}
